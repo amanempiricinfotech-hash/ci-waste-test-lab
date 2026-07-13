@@ -1,0 +1,5 @@
+{
+  "category": "duplicate-tests",
+  "description": "The complete test suite runs once before and once after the build.",
+  "expectedWasteMinutes": 12
+}
