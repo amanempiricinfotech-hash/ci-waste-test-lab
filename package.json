@@ -1,0 +1,22 @@
+{
+  "name": "ci-waste-test-lab",
+  "version": "1.0.0",
+  "description": "A deliberately inefficient GitHub Actions fixture for CI waste analysis.",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test",
+    "build": "esbuild src/index.js --bundle --platform=node --format=esm --outfile=dist/index.js --sourcemap"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.2",
+    "eslint": "^9.39.1"
+  }
+}
