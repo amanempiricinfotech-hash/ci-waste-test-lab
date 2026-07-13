@@ -1,0 +1,5 @@
+{
+  "category": "cold-install",
+  "description": "Every run installs dependencies without an npm cache.",
+  "expectedWasteMinutes": 8
+}
